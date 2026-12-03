@@ -1,11 +1,11 @@
 {
-  "current": 143,
-  "current_end": "2026-12-01",
-  "current_start": "2026-07-12",
+  "current": 1,
+  "current_end": "2026-12-03",
+  "current_start": "2026-12-03",
   "longest": 143,
   "longest_end": "2026-12-01",
   "longest_start": "2026-07-12",
-  "total": 4295,
+  "total": 4296,
   "total_start": "2024-05-11",
   "user": "realvidhaan"
 }
